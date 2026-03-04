@@ -1,0 +1,39 @@
+version: "3.8"
+
+services:
+  # ---- MongoDB (our filing cabinet) ----
+  mongo:
+    image: mongo:7 # Use the official MongoDB image
+    container_name: mongo
+    ports:
+      - "27017:27017" # Make it accessible on port 27017
+    volumes:
+      - mongo-data:/data/db # Save data even if container restarts
+
+  # ---- Backend (our brain) ----
+  backend:
+    build: ./backend # Build from the backend/Dockerfile
+    container_name: backend
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./backend/.env # Load our secret settings
+    depends_on:
+      - mongo # Start MongoDB BEFORE the backend
+    # For development: auto-restart and live code changes
+    volumes:
+      - ./backend/src:/app/src
+    command: npm run dev
+
+  # ---- Frontend (our storefront) ----
+  frontend:
+    build: ./frontend
+    container_name: frontend
+    ports:
+      - "3000:80" # Our React app will be on port 3000
+    depends_on:
+      - backend # Start backend BEFORE the frontend
+
+# This saves MongoDB data permanently
+volumes:
+  mongo-data:
