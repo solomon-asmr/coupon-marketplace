@@ -1,5 +1,3 @@
-// backend/src/controllers/adminController.js
-
 const productService = require("../services/productService");
 
 // ============================================

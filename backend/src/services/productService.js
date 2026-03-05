@@ -1,5 +1,3 @@
-// backend/src/services/productService.js
-
 const productRepository = require("../repositories/productRepository");
 const {
   NotFoundError,

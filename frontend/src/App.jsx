@@ -1,5 +1,3 @@
-// frontend/src/App.jsx
-
 import { useState } from "react";
 import AdminPage from "./AdminPage";
 import CustomerPage from "./CustomerPage";

@@ -1,5 +1,3 @@
-// backend/src/controllers/resellerController.js
-
 const productService = require("../services/productService");
 
 // ============================================

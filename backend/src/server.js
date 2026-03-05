@@ -1,5 +1,3 @@
-// backend/src/server.js
-
 // ============================================
 // STEP 1: Load environment variables FIRST
 // ============================================

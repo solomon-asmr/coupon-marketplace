@@ -1,5 +1,3 @@
-// backend/src/middlewares/auth.js
-
 const { UnauthorizedError } = require("../utils/errors");
 
 // ============================================

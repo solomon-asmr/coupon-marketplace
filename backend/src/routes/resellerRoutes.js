@@ -1,5 +1,3 @@
-// backend/src/routes/resellerRoutes.js
-
 const express = require("express");
 const router = express.Router();
 const resellerController = require("../controllers/resellerController");

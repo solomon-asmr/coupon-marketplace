@@ -1,5 +1,3 @@
-// frontend/src/CustomerPage.jsx
-
 import { useState, useEffect } from "react";
 import { getAvailableProducts, purchaseProduct } from "./api";
 

@@ -1,5 +1,3 @@
-// backend/src/middlewares/errorHandler.js
-
 // ============================================
 // GLOBAL ERROR HANDLER
 // ============================================

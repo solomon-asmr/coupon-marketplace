@@ -1,5 +1,3 @@
-// backend/src/config/db.js
-
 // Import mongoose — our "translator" to talk to MongoDB
 const mongoose = require("mongoose");
 

@@ -1,5 +1,3 @@
-// backend/src/repositories/productRepository.js
-
 const Product = require("../models/Product");
 
 // ============================================

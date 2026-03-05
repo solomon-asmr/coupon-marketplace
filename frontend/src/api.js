@@ -1,5 +1,3 @@
-// frontend/src/api.js
-
 import axios from "axios";
 
 // ============================================

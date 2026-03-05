@@ -1,5 +1,3 @@
-// frontend/src/AdminPage.jsx
-
 import { useState, useEffect } from "react";
 import { createProduct, getAllProducts, deleteProduct } from "./api";
 
