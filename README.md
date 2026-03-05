@@ -22,34 +22,6 @@ Controllers → Services → Repositories → Database
 - **Repositories** handle database operations
 - **Middlewares** handle authentication and error formatting
 
-## Project Structure
-
-coupon-marketplace/
-├── backend/
-│ ├── src/
-│ │ ├── config/ # Database connection
-│ │ ├── controllers/ # Request handlers (admin, reseller, customer)
-│ │ ├── middlewares/ # Auth & error handling
-│ │ ├── models/ # Mongoose schemas
-│ │ ├── repositories/ # Database operations
-│ │ ├── routes/ # API route definitions
-│ │ ├── services/ # Business logic
-│ │ ├── utils/ # Custom error classes
-│ │ └── server.js # App entry point
-│ ├── Dockerfile
-│ └── .env.example
-├── frontend/
-│ ├── src/
-│ │ ├── api.js # API helper functions
-│ │ ├── AdminPage.jsx # Admin panel component
-│ │ ├── CustomerPage.jsx # Customer store component
-│ │ ├── App.jsx # Main app with navigation
-│ │ └── main.jsx # Entry point
-│ ├── Dockerfile
-│ └── nginx.conf
-├── docker-compose.yml
-└── README.md
-
 ## Getting Started
 
 ### Prerequisites
