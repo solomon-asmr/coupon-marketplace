@@ -97,7 +97,7 @@ Authorization: Bearer <token>
 
 #### Get Available Products
 
-GET /api/v1/products
+      GET /api/v1/products
 
 Response 200:
 
@@ -115,7 +115,7 @@ Response 200:
 
 #### Get Product By ID
 
-GET /api/v1/products/{productId}
+      GET /api/v1/products/{productId}
 
 Response 200:
 
@@ -140,7 +140,7 @@ Response 404:
 
 #### Purchase Product
 
-POST /api/v1/products/{productId}/purchase
+      POST /api/v1/products/{productId}/purchase
 
 Request:
 
@@ -174,7 +174,7 @@ Error Responses:
 
 #### Create Product
 
-POST /api/admin/products
+      POST /api/admin/products
 
 Request:
 
@@ -192,29 +192,29 @@ Request:
 
 #### Get All Products
 
-GET /api/admin/products
+      GET /api/admin/products
 
 #### Get Product By ID
 
-GET /api/admin/products/{id}
+      GET /api/admin/products/{id}
 
 #### Update Product
 
-PUT /api/admin/products/{id}
+      PUT /api/admin/products/{id}
 
 #### Delete Product
 
-DELETE /api/admin/products/{id}
+      DELETE /api/admin/products/{id}
 
 ### Customer API Endpoints
 
 #### Get Available Products
 
-GET /api/customer/products
+      GET /api/customer/products
 
 #### Purchase Product
 
-POST /api/customer/products/{productId}/purchase
+      POST /api/customer/products/{productId}/purchase
 
 ## Business Rules
 
