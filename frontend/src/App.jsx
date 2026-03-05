@@ -1,35 +1,70 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+// frontend/src/App.jsx
+
+import { useState } from "react";
+import AdminPage from "./AdminPage";
+import CustomerPage from "./CustomerPage";
+
+// ============================================
+// MAIN APP — Simple page switcher
+// ============================================
+// We use a simple state-based "router" instead of react-router
+// because the task says "minimal" — no need for a routing library.
+//
+// The user clicks "Admin Mode" or "Customer Mode" and the
+// corresponding page component renders.
 
 function App() {
-  const [count, setCount] = useState(0)
+  // Which page are we showing? 'customer' or 'admin'
+  const [page, setPage] = useState("customer");
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
+    <div>
+      {/* ---- Navigation Bar ---- */}
+      <nav
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          gap: "10px",
+          padding: "15px",
+          backgroundColor: "#343a40",
+        }}
+      >
+        <button
+          onClick={() => setPage("customer")}
+          style={{
+            padding: "10px 20px",
+            backgroundColor: page === "customer" ? "#007bff" : "#6c757d",
+            color: "white",
+            border: "none",
+            borderRadius: "4px",
+            cursor: "pointer",
+            fontSize: "16px",
+          }}
+        >
+          Customer Mode
         </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+        <button
+          onClick={() => setPage("admin")}
+          style={{
+            padding: "10px 20px",
+            backgroundColor: page === "admin" ? "#007bff" : "#6c757d",
+            color: "white",
+            border: "none",
+            borderRadius: "4px",
+            cursor: "pointer",
+            fontSize: "16px",
+          }}
+        >
+          Admin Mode
+        </button>
+      </nav>
+
+      {/* ---- Page Content ---- */}
+      {/* This is called "conditional rendering" — 
+          show one component OR the other based on state */}
+      {page === "admin" ? <AdminPage /> : <CustomerPage />}
+    </div>
+  );
 }
 
-export default App
+export default App;
